@@ -169,7 +169,7 @@ st.set_page_config(page_title="AI Image Super-Resolution Dashboard", layout="wid
 # Color Styling applied directly to elements
 st.markdown("""<div style='text-align: center; margin-bottom: 20px;'>
 <h1 style='color: #FF4B4B; font-family: sans-serif;'>AI Image Super-Resolution Engine</h1>
-<p style='color: #7f8c8d;'>A University Project: Enhancing Images to HD, 2K, and 4K Resolutions using a Pure PyTorch Real-ESRGAN Model</p>
+<p style='color: #7f8c8d;'>:Created By Hassaan Khan</p>
 </div>""", unsafe_allow_html=True)
 
 # Model weights preparation
